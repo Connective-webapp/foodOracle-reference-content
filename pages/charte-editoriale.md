@@ -2,11 +2,11 @@
 id: 01M5MQ4T8W00FJM7R527SJ75QE
 slug: charte-editoriale
 titre: Charte éditoriale et méthodologie
-description: Comment FoodOracle construit ses fiches, quelles données sont calculées par le code, comment le contenu est relu, et comment les erreurs sont corrigées.
+description: Comment C'est Bouillant construit ses fiches, quelles données sont calculées par le code, comment le contenu est relu, et comment les erreurs sont corrigées.
 langue: fr
 statut: publie
 publie_le: "2026-10-30T09:00:00+01:00"
-modifie_le: 2026-11-15T12:00:00+01:00
+modifie_le: 2026-12-11T12:00:00+01:00
 auteur: fabrizio-guerrini
 relu_par: null
 relu_le: null
@@ -22,7 +22,7 @@ mots_cles:
 noindex: false
 ---
 
-Cette charte décrit la manière dont FoodOracle est construit. Elle sert au lecteur, qui doit pouvoir savoir d'où vient une information, et à l'équipe, qui doit appliquer les mêmes règles à chaque fiche.
+Cette charte décrit la manière dont C'est Bouillant est construit. Elle sert au lecteur, qui doit pouvoir savoir d'où vient une information, et à l'équipe, qui doit appliquer les mêmes règles à chaque fiche.
 
 ## Ce qu'une fiche contient
 
@@ -70,8 +70,6 @@ Le libellé « relu par la rédaction » n'apparaît qu'après une relecture h
 
 Les contenus sont publiés sous la responsabilité éditoriale du directeur de la publication.
 
-Le chat du site répond à partir des contenus publiés. Il indique qu'il est automatisé, et il peut se tromper. Il ne demande aucune donnée personnelle.
-
 ## Sources et corrections
 
 Les articles d'actualité citent leurs sources : titre, adresse, date de consultation. Un chiffre d'article renvoie à une source primaire quand elle existe, et la date de consultation est notée.
@@ -80,7 +78,7 @@ Une erreur peut être signalée par la page [contact](/contact/). Une correction
 
 ## Indépendance
 
-FoodOracle ne publie aucun contenu contre rémunération. Si un partenariat était un jour conclu avec un tiers, il serait signalé comme tel sur le contenu concerné. Le site ne vend pas de données et n'affiche aucune publicité de tiers. FoodOracle est édité par CONNECTIVE, qui fait un logiciel de marge et de food cost pour les restaurants, et le site sert aussi à le faire connaître. Certaines pages portent pour cela un encart de l'éditeur. Il est signalé par la mention « Communication de CONNECTIVE, éditeur de FoodOracle », placé à l'écart du texte, et limité à un par page. Les fiches et les articles ne sont pas écrits pour ces encarts : chaque page répond d'abord à sa question, et les calculs y sont donnés en entier.
+C'est Bouillant ne publie aucun contenu contre rémunération. Si un partenariat était un jour conclu avec un tiers, il serait signalé comme tel sur le contenu concerné. Le site ne vend pas de données et n'affiche aucune publicité de tiers. C'est Bouillant est édité par Fabrizio Guerrini (entrepreneur individuel), fondateur de CONNECTIVE, un logiciel de marge et de food cost pour les restaurants, que le site sert aussi à faire connaître. Certaines pages portent pour cela un encart de l'éditeur. Il est signalé par la mention « Communication de CONNECTIVE, fondée par l'éditeur de C'est Bouillant », placé à l'écart du texte, et limité à un par page. Les fiches et les articles ne sont pas écrits pour ces encarts : chaque page répond d'abord à sa question, et les calculs y sont donnés en entier.
 
 ## Évolution de la charte
 
